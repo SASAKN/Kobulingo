@@ -1,0 +1,32 @@
+[{
+    "level": 1,
+    "type": "choice",
+    "category": "Vocabulary",
+    "question": "What does 'いと' (ito) mean?",
+    "options": ["Very", "Little by little", "Sad", "Beautiful"],
+    "correct": "Very"
+},
+{
+    "level": 2,
+    "type": "choice",
+    "category": "Translation",
+    "question": "Translate: '春はあけぼの。'",
+    "options": ["In spring, the dawn is the best.", "Spring is coming.", "Flowers bloom in spring.", "The night of spring."],
+    "correct": "In spring, the dawn is the best."
+},
+{
+    "level": 2,
+    "type": "writing",
+    "category": "Writing Challenge",
+    "question": "Translate into English: 'いとをかし。'",
+    "correct": "Very charming"
+},
+{
+    "level": 3,
+    "type": "reading",
+    "category": "Reading",
+    "passage": "今は昔、竹取の翁といふものありけり。",
+    "question": "Who is the main character mentioned?",
+    "options": ["A princess", "An old bamboo cutter", "A samurai", "A bird"],
+    "correct": "An old bamboo cutter"
+}]
